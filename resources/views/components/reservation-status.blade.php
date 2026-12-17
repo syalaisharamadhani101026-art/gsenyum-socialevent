@@ -1,0 +1,2 @@
+@props(['reservation'])
+<span @class(['badge', 'warning' => in_array($reservation->effectiveStatus(), ['pending', 'review']), 'full' => $reservation->effectiveStatus() === 'expired', 'open' => $reservation->status === 'confirmed'])><x-icon :name="$reservation->status === 'confirmed' ? 'check' : ($reservation->effectiveStatus() === 'expired' ? 'lock' : 'clock')" size="15"/>{{ $reservation->statusLabel() }}</span>

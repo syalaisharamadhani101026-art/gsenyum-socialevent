@@ -1,0 +1,16 @@
+.banquet-table{min-width:760px}
+.banquet-table th,.banquet-table td{text-align:center;vertical-align:middle;padding:10px 12px;border-bottom:1px solid var(--line);font-weight:400}
+.banquet-table th{font-weight:600}
+.banquet-actions{display:flex;justify-content:center;align-items:center;gap:8px}
+.banquet-form{max-width:980px}
+.banquet-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.banquet-form .form-field{margin-bottom:16px}
+.banquet-form input,.banquet-form select,.banquet-form textarea,.banquet-review input,.banquet-review select,.banquet-review textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff}
+.banquet-detail h2{font-size:20px;margin-top:24px}
+.banquet-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;margin-bottom:18px}
+.banquet-filters .form-field{margin:0}
+.banquet-review{max-width:850px}
+.banquet-review .form-field{margin:14px 0}
+.banquet-history{margin-top:28px}
+.banquet-history li{padding:12px 0;border-bottom:1px solid var(--line)}
+@media(max-width:700px){.banquet-form-grid,.banquet-filters{grid-template-columns:1fr}.banquet-table{min-width:700px}}

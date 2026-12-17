@@ -1,0 +1,150 @@
+/* Financial report screen theme. Print keeps a white paper surface below. */
+.financial-report-page .admin-shell{background:var(--cream);min-width:0}
+.financial-report-page .admin-content{background:transparent;min-width:0;min-height:calc(100vh - 78px);padding:36px 30px 45px}
+.financial-report{min-width:0;color:var(--ink);font-size:13px;line-height:1.65}
+.financial-report h1,.financial-report h2,.financial-report h3{font-family:var(--serif);font-weight:500;letter-spacing:-.035em}
+.financial-report-heading{padding:0 0 20px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.financial-report-heading .report-readonly{float:right;font-size:10px;color:var(--dark-gold);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.financial-report-heading .report-hotel{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.11em;color:var(--dark-gold);margin-bottom:7px}
+.financial-report-heading h1{font-size:31px;line-height:1.3;margin-bottom:9px;color:var(--ink)}
+.financial-report .report-period{font-size:13px;margin-bottom:3px}
+.financial-report .report-period strong{font-weight:600}
+.financial-report .report-context{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.financial-report .report-context span{color:var(--muted)}
+.financial-report .panel{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:none}
+.financial-report .report-filters{gap:16px;padding:23px;margin:0 0 23px;background:#fff;border-color:var(--line);border-radius:15px}
+.financial-report .report-filters>.form-field{flex:1 1 220px;min-width:0;margin:0}
+.financial-report .report-filters>.form-field:has(input[type=date]){flex:0 1 145px;min-width:135px}
+.financial-report .report-filters label{font-size:12px;font-weight:500;margin-bottom:7px;color:var(--ink)}
+.financial-report .report-filters input,.financial-report .report-filters select{width:100%;min-height:48px;height:48px;border-radius:9px;padding:10px 14px;font-size:13px;background:#fdfbf7;line-height:1.4}
+.financial-report .report-filters .button{min-height:48px;padding:10px 21px;font-size:13px;border-radius:9px;white-space:nowrap}
+.financial-report .report-filters>.report-reset{margin:0 0 12px auto;font-size:12px}
+.financial-report .text-link{color:#795715;font-weight:500}
+.financial-report .text-link:hover{text-decoration:underline;text-underline-offset:3px}
+.financial-report .table-scroll{overflow-x:auto;max-width:100%;overscroll-behavior-x:contain}
+.financial-report .table-scroll:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.financial-report .event-table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45;color:#26251f}
+.financial-report .event-table th,.financial-report .event-table td{padding:10px 12px;border:0;border-bottom:1px solid var(--line);vertical-align:middle}
+.financial-report .event-table th:first-child,.financial-report .event-table td:first-child{width:auto}
+.financial-report .event-table thead th{background:#faf7f0;color:var(--ink);font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:0;text-transform:none;text-align:left;white-space:nowrap}
+.financial-report .event-table small{display:block;font-size:10px;line-height:1.5;color:#716b60;margin-top:3px;white-space:normal;overflow-wrap:anywhere}
+.financial-report .event-table .col-debit,.financial-report .event-table .col-kredit,.financial-report .event-table .col-saldo,.financial-report .event-table .col-amount{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.financial-report .event-table .col-date{width:102px;white-space:nowrap}
+.financial-report .event-table .col-journal{width:185px}
+.financial-report .event-table .col-ref{width:175px}
+.financial-report .event-table .col-debit,.financial-report .event-table .col-kredit{width:145px}
+.financial-report .event-table .col-account{min-width:230px}
+.financial-report .report-reference{font-size:10px;line-height:1.55;overflow-wrap:anywhere}
+.financial-report .journal-report-table{min-width:970px}
+.financial-report .journal-group{break-inside:avoid}
+.financial-report .journal-group .journal-first-line>td{border-top:2px solid var(--line)}
+.financial-report .event-table .journal-credit-line{padding-left:27px}
+.financial-report .event-table tfoot td,.financial-report .event-table tfoot th{padding:12px;background:#faf7f0;border-top:2px solid var(--line);font-weight:600}
+.financial-report .event-table tfoot th{text-align:left}
+.financial-report .event-table tfoot .report-subtotal-row>*{background:#fcfaf5;border-top:1px solid var(--line);font-weight:500}
+.financial-report .report-caption{font-size:11px;line-height:1.6;color:#6a645b;margin:12px 0 18px}
+.financial-report .ledger-account-heading{padding:0;margin:0 0 12px;background:transparent}
+.financial-report .ledger-account-heading h3{font-size:21px;margin-bottom:4px}
+.financial-report .ledger-account-heading p{font-size:11px;color:#6a645b}
+.financial-report .ledger-account-section{margin:0 0 18px;padding:20px;border:1px solid var(--line);border-radius:15px;background:#fff;min-width:0}
+.financial-report .ledger-account-section:last-of-type{border-bottom:1px solid var(--line)}
+.financial-report .ledger-detail-link{display:inline-block;margin-top:6px;font-size:11px}
+.financial-report .ledger-no-movements{font-size:12px;color:#6a645b;margin:0}
+.financial-report .ledger-preview-note{margin-bottom:0}
+.financial-report .ledger-period-balances{display:flex;flex-wrap:wrap;gap:12px 36px;margin:0 0 15px;padding:10px 0;border-block:1px solid var(--line)}
+.financial-report .ledger-period-balances>div{display:flex;align-items:baseline;gap:12px}
+.financial-report .ledger-period-balances dt{font-size:11px;color:#615a4e}
+.financial-report .ledger-period-balances dd{margin:0;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.financial-report .ledger-report-table{min-width:970px}
+.financial-report .ledger-report-table .col-saldo{min-width:170px}
+.financial-report .ledger-desc{font-size:12px;font-weight:400}
+.financial-report .balance-side{font-size:10px;margin-left:4px;color:#6a604f}
+.financial-report .balance-side abbr{text-decoration:none;font-weight:600}
+.financial-report .event-table .report-opening-row>*{background:#faf7ef;font-size:11px}
+.financial-report .expense-report-table{min-width:1110px}
+.expense-financial-report .expense-report-table{min-width:1280px}
+.expense-financial-report .expense-report-table th,.expense-financial-report .expense-report-table td{text-align:center;vertical-align:middle;padding:8px 10px;font-weight:400}
+.expense-financial-report .expense-report-table thead th{font-weight:600}
+.expense-financial-report .expense-report-table .col-amount,.expense-financial-report .expense-report-table tfoot th{text-align:center}
+.expense-financial-report .expense-report-table .record-action{width:44px;height:44px;padding:14px;border:0;background:transparent;color:var(--dark-gold);border-radius:5px;display:inline-flex;align-items:center;justify-content:center}
+.expense-financial-report .expense-report-table .record-action:hover{background:#f6f1e6}
+.expense-financial-report .expense-report-table .record-action:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.expense-financial-report .expense-report-actions,.expense-financial-report .expense-report-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:12px 0}
+.expense-financial-report .expense-report-actions p,.expense-financial-report .expense-report-footer p{margin:0;color:#686258;font-size:12px}
+.expense-financial-report .expense-report-actions .button{font-size:12px;min-height:36px;padding:8px 14px}
+@media(max-width:700px){.expense-financial-report .expense-report-actions,.expense-financial-report .expense-report-footer{align-items:flex-start;flex-direction:column}.expense-financial-report .expense-report-table th,.expense-financial-report .expense-report-table td{padding:7px 8px}}
+.financial-report .event-table .report-estimate{color:#777063;background:#fcfbf7;font-weight:400}
+.financial-report .event-table .report-estimate small{font-size:9px}
+.financial-report .event-table .report-actual{font-weight:600;color:#26251f}
+.financial-report .revenue-summary-table{min-width:620px}
+.financial-report .revenue-schedule-summary{margin-bottom:16px}
+.financial-report .report-drilldown{border:1px solid var(--line);border-radius:15px;margin-bottom:16px;background:#fff;overflow:hidden}
+.financial-report .report-drilldown>summary{padding:14px 18px;background:#faf7f0;color:var(--dark-gold);font-size:12px;font-weight:600;cursor:pointer}
+.financial-report .report-drilldown>summary span{font-size:10px;font-weight:400;margin-left:8px;color:#6a645b}
+.financial-report .revenue-report-table{min-width:840px}
+.financial-report .pagination{margin:14px 0;font-size:11px;gap:14px}
+.financial-report .pagination .button{font-size:11px;min-height:32px;padding:5px 12px;border-radius:4px}
+.financial-report .report-drilldown>.pagination{padding:0 14px}
+.financial-report .profit-loss-statement{margin:0;padding:0;max-width:100%;overflow:hidden}
+.financial-report .profit-loss-table{min-width:490px}
+.financial-report .profit-loss-table th:last-child,.financial-report .profit-loss-table td:last-child{width:30%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.financial-report .profit-loss-table .report-section-row th{padding:11px;background:#faf7ef;color:#342e23;text-align:left;font-size:12px;text-transform:none;letter-spacing:0}
+.financial-report .profit-loss-table .pl-detail-row td:first-child{padding-left:29px;color:#38352e;font-size:12px}
+.financial-report .profit-loss-table .pl-account-name{font-size:12px}
+.financial-report .profit-loss-table .report-total-row>*{background:#f6f1e6;font-weight:600;border-top:1px solid #bcaf96}
+.financial-report .profit-loss-table .report-profit-row>*{background:#f1e8d5;border-top:2px solid #ac9976;font-family:var(--sans);font-size:13px;color:#30291b;font-weight:600;text-transform:none;letter-spacing:0}
+.financial-report .profit-loss-table .report-profit-final>*{background:#eae0c8;font-size:14px}
+.financial-report .pl-incomplete-alert{padding:15px;margin-bottom:16px;border-left:3px solid #b55737;font-size:12px}
+.financial-report .pl-incomplete-alert h3{font-size:17px;margin-bottom:7px}
+.financial-report .report-empty{padding:25px 16px;text-align:center;font-size:12px;color:#6a645b}
+.financial-report .report-empty strong,.financial-report .report-empty h3{display:block;font-size:14px;color:#403b31;margin-bottom:6px}
+.revenue-report .revenue-filters>.form-field:last-of-type{flex:1 1 200px}
+.revenue-report .revenue-report-table{min-width:1150px}
+.revenue-report .revenue-report-table th,.revenue-report .revenue-report-table td,.revenue-report .revenue-holders-table th,.revenue-report .revenue-holders-table td,.revenue-report .revenue-journal-table th,.revenue-report .revenue-journal-table td{text-align:center;vertical-align:middle;padding:8px 10px;font-weight:400}
+.revenue-report .revenue-report-table thead th,.revenue-report .revenue-holders-table thead th,.revenue-report .revenue-journal-table thead th{font-weight:600}
+.revenue-report .revenue-report-table .col-amount{text-align:center}
+.revenue-report .revenue-report-table tfoot th{text-align:center}
+.revenue-report .revenue-report-table .record-action{width:44px;height:44px;padding:14px;border:0;background:transparent;color:var(--dark-gold);border-radius:5px;display:inline-flex;align-items:center;justify-content:center}
+.revenue-report .revenue-report-table .record-action:hover{background:#f6f1e6}
+.revenue-report .revenue-report-table .record-action:focus-visible,.revenue-report .revenue-name-link:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.revenue-report .revenue-name-link{border:0;padding:0;background:none;color:#795715;font:inherit;font-weight:400;text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:inherit}
+.revenue-report .revenue-result-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#686258;font-size:12px;margin:11px 0}
+.revenue-report .revenue-result-footer p{margin:0}
+.revenue-report .revenue-back{margin:0 0 16px}
+.revenue-report .revenue-detail-summary{max-width:1000px;padding:20px;margin-bottom:16px}
+.revenue-report .revenue-detail-summary h2{font-size:22px;margin:0 0 13px}
+.revenue-report .revenue-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin:0}
+.revenue-report .revenue-facts dt{font-size:11px;color:#716b60}
+.revenue-report .revenue-facts dd{margin:3px 0 0;overflow-wrap:anywhere;font-size:13px}
+.revenue-report .revenue-holders-table{min-width:560px}
+.revenue-dialog{width:min(680px,calc(100% - 28px));max-height:85vh;overflow-y:auto}
+.financial-report-page .revenue-dialog{border-color:var(--line);border-radius:18px;background:#fff}
+.financial-report-page .revenue-dialog h2{font:500 23px var(--serif);margin:0 0 15px}
+.financial-report .journal-detail-facts{margin-bottom:18px}
+.financial-report .journal-detail-facts .reservation-facts{margin:0;padding:0;border:0}
+.financial-report .journal-detail-back{margin:0 0 18px}
+.revenue-dialog .revenue-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.revenue-dialog .revenue-journal-table{min-width:480px;margin-top:16px}
+.revenue-dialog .table-scroll{overflow-x:auto}
+@media(max-width:700px){.revenue-report .revenue-facts,.revenue-dialog .revenue-facts{grid-template-columns:1fr}.revenue-report .revenue-result-footer{align-items:flex-start;flex-direction:column}.revenue-report .revenue-report-table th,.revenue-report .revenue-report-table td{padding:7px 8px}}
+@media(max-width:700px){
+    .financial-report-page .admin-content{padding:26px 18px}
+    .financial-report-heading h1{font-size:28px}
+    .financial-report-heading .report-hotel{font-size:10px;letter-spacing:.05em}
+    .financial-report .report-context span{display:block;margin-top:3px}
+    .financial-report .report-filters{gap:14px;padding:19px}
+    .financial-report .report-filters>.form-field{flex-basis:100%;min-width:0}
+    .financial-report .report-filters>.form-field:has(input[type=date]){flex:1 1 calc(50% - 10px);min-width:0}
+    .financial-report .report-filters .button{flex:1}
+    .financial-report .report-filters>.report-reset{padding:10px 8px;margin:0}
+    .financial-report .ledger-period-balances{gap:10px;padding:10px 0}
+    .financial-report .ledger-period-balances>div{width:100%;justify-content:space-between;gap:10px}
+    .financial-report .ledger-account-heading h3{font-size:15px}
+    .financial-report .event-table th,.financial-report .event-table td{padding:9px 10px}
+    .financial-report .event-table .journal-credit-line{padding-left:23px}
+    .financial-report .ledger-account-section{padding:16px}
+}
+@media print{
+    .financial-report-page,.financial-report-page .admin-shell,.financial-report-page .admin-content{background:#fff}
+    .financial-report-page .financial-report .panel,.financial-report-page .financial-report .ledger-account-section{background:#fff}
+}
